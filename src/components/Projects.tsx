@@ -30,9 +30,9 @@ function FinanceDashboardPreview() {
       <div className="relative flex items-center justify-between border-b border-white/[0.07] pb-3">
         <div className="flex items-center gap-2">
           <TrendingUp className="w-4 h-4 text-[#FF6B1A]" aria-hidden="true" />
-          <span className="font-mono text-xs text-zinc-200">AI Finance Dashboard</span>
+          <span className="font-mono text-xs text-zinc-200">Pennywise</span>
         </div>
-        <span className="font-mono text-[11px] text-zinc-500">Flask · Python</span>
+        <span className="font-mono text-[11px] text-zinc-500">Flask · SQLite</span>
       </div>
 
       {/* Mini KPI row */}
@@ -249,7 +249,7 @@ export function Projects() {
                           className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-[#16161b] border border-white/10 hover:border-[#FF6B1A]/60 text-xs font-medium text-zinc-200 hover:text-white transition-colors whitespace-nowrap shrink-0"
                         >
                           <Github className="w-3.5 h-3.5 text-[#FF6B1A] shrink-0" aria-hidden="true" />
-                          <span>View Source Code</span>
+                          <span>{project.repoLabel ?? 'View Source Code'}</span>
                         </motion.a>
                       )}
                       {project.liveUrl && (
@@ -361,7 +361,7 @@ export function Projects() {
                         className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-[#16161b] border border-white/10 hover:border-[#FF6B1A]/60 text-xs font-medium text-zinc-200 hover:text-white transition-colors whitespace-nowrap shrink-0"
                       >
                         <Github className="w-3.5 h-3.5 text-[#FF6B1A] shrink-0" aria-hidden="true" />
-                        <span>View Source Code</span>
+                        <span>{selectedProject.repoLabel ?? 'View Source Code'}</span>
                       </a>
                     )}
                     {selectedProject.liveUrl && (

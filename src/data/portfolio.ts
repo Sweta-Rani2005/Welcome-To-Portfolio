@@ -38,6 +38,7 @@ export interface ProjectItem {
   /** Populate with actual repository or live deployment URLs when available */
   liveUrl?: string;
   repoUrl?: string;
+  repoLabel?: string;
 }
 
 export type CertificationProvider =
@@ -89,7 +90,7 @@ export const PROFILE = {
   ],
   portraitUrl: '/assets/aistudio/WhatsApp_Image_2026-12-10_at_4.44.39_PM_fcc33ff5.jpeg',
   /** Supplied official resume PDF (can also be replaced with a Google Drive URL) */
-  resumeUrl: '/assets/aistudio/Sweta-Rani-Resume_cc628490.pdf',
+  resumeUrl: '/assets/aistudio/Sweta_Rani_Resume__3__8b1ba483.pdf',
   resumeFileName: 'Sweta-Rani-Resume.pdf',
   contact: {
     email: 'swetarani.703314@gmail.com',
@@ -220,19 +221,20 @@ export const EXPERIENCES: ExperienceItem[] = [
 export const PROJECTS: ProjectItem[] = [
   {
     id: 'ai-finance-dashboard',
-    title: 'AI Finance Dashboard',
+    title: 'Pennywise – AI Finance Dashboard',
     category: 'Web Application',
-    technologies: ['Python', 'Flask', 'HTML', 'CSS'],
+    technologies: ['Python', 'Flask', 'SQLite', 'HTML', 'CSS', 'JavaScript'],
     description:
-      'Dashboard for monthly income and expenses, savings estimation and basic financial guidance.',
+      'A responsive personal finance dashboard built using Python, Flask, SQLite, HTML, CSS and JavaScript. It helps users track income and expenses, monitor monthly savings, view financial analytics and receive basic rule-based financial guidance.',
     highlights: [
-      'Tracks monthly income and expense entries in a structured dashboard view.',
-      'Computes savings estimation based on recorded financial inputs.',
-      'Provides basic financial guidance built with Python, Flask, HTML, and CSS.',
+      'Tracks income and expenses with persistent SQLite storage via Python and Flask.',
+      'Monitors monthly savings and displays clear financial analytics.',
+      'Provides basic rule-based financial guidance in a responsive HTML, CSS, and JavaScript UI.',
     ],
     visualType: 'finance',
     liveUrl: 'https://pennywise-ai-finance-dashboard.onrender.com/',
     repoUrl: 'https://github.com/Sweta-Rani2005/Pennywise-AI-Finance-Dashboard-',
+    repoLabel: 'GitHub',
   },
   {
     id: 'clothing-ecommerce',
